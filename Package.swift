@@ -27,7 +27,7 @@ let package = Package(
     products: [.library(name: "PadDockCore", targets: ["PadDockCore"])],
     dependencies: mlxPackages + [
         .package(url: "https://github.com/apple/swift-nio-ssh.git", revision: "787f7de9f6b952338cb4af7378fe12ad111c1804"),
-        .package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.0"),
+        .package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
         .package(url: "https://github.com/swhitty/FlyingFox.git", revision: "d7eeb6778b281b9c5705f9855db51d287faae89e")],
     targets: guestTargets + engines + [
         .target(name: "PadDockCore", dependencies: guestProducts + mlxProducts + [
